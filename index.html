@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CURIOVERSE - The World of Curiosity</title>
+
+    <meta name="description" content="Explore fascinating facts about science, technology, nature, space, history and everyday life.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span>✦</span> CURIOVERSE
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#favorites">Favorites</a>
+            <a href="#about">About</a>
+
+            <a href="dashboard.html">📊 Dashboard</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button id="themeToggle" aria-label="Toggle theme">
+                🌙
+            </button>
+
+            <a href="#explore" class="nav-btn">
+                Start Exploring
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome-text">
+                ✨ WELCOME TO THE WORLD OF DISCOVERY
+            </p>
+
+            <h1>
+                CURIO<span>VERSE</span>
+            </h1>
+
+            <h2>
+                The World of Curiosity
+            </h2>
+
+            <p class="hero-description">
+                Explore the unknown, discover fascinating facts,
+                and unlock the mysteries of our incredible universe.
+                Every question leads to a new discovery.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#explore" class="primary-btn">
+                    Explore Now →
+                </a>
+
+                <a href="#daily" class="secondary-btn">
+                    Discover Today's Fact
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900"
+                alt="Earth viewed from space">
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH SECTION -->
+    <section class="search-section">
+
+        <h2>What Makes You Curious?</h2>
+
+        <p>Search for something interesting to discover.</p>
+
+        <div class="search-box">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search science, space, nature..."
+                aria-label="Search discoveries">
+
+            <button id="searchButton">
+                Search 🔍
+            </button>
+
+        </div>
+
+        <p id="searchMessage" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- EXPLORE CATEGORIES -->
+    <section class="explore-section" id="explore">
+
+        <div class="section-heading">
+
+            <p>EXPLORE THE UNKNOWN</p>
+
+            <h2>Discover Your Curiosity</h2>
+
+            <span>
+                Choose a world and begin your journey of discovery.
+            </span>
+
+        </div>
+
+        <div class="category-grid">
+
+            <article class="category-card">
+                <div class="category-icon">🔬</div>
+                <h3>Science</h3>
+                <p>Discover scientific wonders and mysteries.</p>
+                <a href="#daily">Explore More →</a>
+            </article>
+
+            <article class="category-card">
+                <div class="category-icon">💻</div>
+                <h3>Technology</h3>
+                <p>Explore inventions and digital innovations.</p>
+                <a href="#daily">Explore More →</a>
+            </article>
+
+            <article class="category-card">
+                <div class="category-icon">🌿</div>
+                <h3>Nature</h3>
+                <p>Discover the beauty of our natural world.</p>
+                <a href="#daily">Explore More →</a>
+            </article>
+
+            <article class="category-card">
+                <div class="category-icon">🪐</div>
+                <h3>Space</h3>
+                <p>Explore planets, stars and galaxies.</p>
+                <a href="#daily">Explore More →</a>
+            </article>
+
+            <article class="category-card">
+                <div class="category-icon">🏛️</div>
+                <h3>History</h3>
+                <p>Discover ancient civilizations and events.</p>
+                <a href="#daily">Explore More →</a>
+            </article>
+
+            <article class="category-card">
+                <div class="category-icon">💡</div>
+                <h3>Everyday Life</h3>
+                <p>Understand interesting things around you.</p>
+                <a href="#daily">Explore More →</a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- DAILY DISCOVERY -->
+    <section class="daily-section" id="daily">
+
+        <div class="section-heading">
+
+            <p>YOUR DAILY DOSE OF KNOWLEDGE</p>
+
+            <h2>Today's Curiosity</h2>
+
+        </div>
+
+        <div class="discovery-card">
+
+            <div class="discovery-icon">🌌</div>
+
+            <h3>Why does the sky appear blue?</h3>
+
+            <p>
+                Sunlight contains different colours.
+                Earth's atmosphere scatters blue light more
+                strongly than most other visible colours.
+            </p>
+
+            <button id="factButton">
+                Discover More ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUIZ SECTION -->
+    <section class="quiz-section" id="quiz">
+
+        <div class="section-heading">
+
+            <p>TEST YOUR KNOWLEDGE</p>
+
+            <h2>Curiosity Challenge</h2>
+
+            <span>
+                Challenge yourself with interesting questions.
+            </span>
+
+        </div>
+
+        <div class="quiz-card">
+
+            <h3>Ready to test your knowledge?</h3>
+
+            <p>
+                Explore interesting questions and discover
+                how much you know about the world.
+            </p>
+
+            <button id="startQuiz">
+                Start Quiz 🚀
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAVORITES SECTION -->
+    <section class="favorites-section" id="favorites">
+
+        <div class="section-heading">
+
+            <p>YOUR PERSONAL COLLECTION</p>
+
+            <h2>Favourite Discoveries</h2>
+
+            <span>
+                Keep your favourite discoveries in one place.
+            </span>
+
+        </div>
+
+        <div id="favoritesList" class="favorites-list">
+
+            <p>No favourite discoveries saved yet.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <div class="section-heading">
+
+            <p>ABOUT OUR PROJECT</p>
+
+            <h2>Why CURIOVERSE?</h2>
+
+        </div>
+
+        <p class="about-description">
+            CURIOVERSE is an interactive educational website
+            designed to develop curiosity and encourage users
+            to explore interesting facts about everyday life,
+            science, technology, nature, history and space.
+
+            Our goal is to make learning enjoyable through
+            exploration, discovery and interactive activities.
+        </p>
+
+    </section>
+
+
+    <!-- WEBSITE STATISTICS -->
+    <section class="statistics-section">
+
+        <div class="stat-card">
+            <h2 id="visitorCount">0</h2>
+            <p>Total Visitors</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="discoveryCount">0</h2>
+            <p>Discoveries</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="quizCount">0</h2>
+            <p>Quizzes Completed</p>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-logo">
+            ✦ CURIOVERSE
+        </div>
+
+        <p>The World of Curiosity</p>
+
+        <p>
+            Explore More. Discover More. Learn More.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#about">About</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 CURIOVERSE. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

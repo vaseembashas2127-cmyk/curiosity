@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CURIOVERSE - Learning Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+/* ===== CURIOVERSE PREMIUM DASHBOARD ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffffff;
+    background:
+        radial-gradient(ellipse at top left, #193b69 0%, transparent 40%),
+        radial-gradient(ellipse at bottom right, #38205c 0%, transparent 40%),
+        #080d1b;
+}
+
+.dashboard {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+/* HEADER */
+
+.dashboard-header {
+    padding: 35px;
+    margin: 25px 0 35px;
+    border-radius: 22px;
+    background: linear-gradient(120deg, #174a86, #542c91, #102b51);
+    border: 1px solid #5578b5;
+    box-shadow: 0 15px 45px #00000055;
+    animation: slideDown 0.8s ease;
+}
+
+.dashboard-header h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 0 0 12px;
+}
+
+.dashboard-header p {
+    color: #d6e7ff;
+    font-size: 16px;
+}
+
+.dashboard-back {
+    color: #83c7ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* STATISTICS CARDS */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    position: relative;
+    padding: 28px 22px;
+    min-height: 155px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #172641, #10192c);
+    border: 1px solid #30466b;
+    box-shadow: 0 10px 25px #00000030;
+    transition: 0.35s ease;
+    overflow: hidden;
+}
+
+.dashboard-card::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: -30px;
+    bottom: -40px;
+    background: #358bff;
+    filter: blur(50px);
+    opacity: 0.35;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-8px);
+    border-color: #61b8ff;
+    box-shadow: 0 15px 35px #168cff30;
+}
+
+.dashboard-card h3 {
+    font-size: 15px;
+    color: #b9cce8;
+    margin: 0 0 20px;
+}
+
+.dashboard-number {
+    font-size: 38px;
+    font-weight: 800;
+    color: #70c4ff;
+}
+
+/* SECTIONS */
+
+.dashboard-section {
+    margin-top: 25px;
+    padding: 30px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #172641, #10192c);
+    border: 1px solid #30466b;
+    box-shadow: 0 10px 30px #00000025;
+    transition: 0.3s;
+    animation: fadeUp 0.8s ease;
+}
+
+.dashboard-section h2 {
+    color: #8bd0ff;
+    margin-top: 0;
+}
+
+.dashboard-section p {
+    color: #c6d4e9;
+    line-height: 1.7;
+}
+
+/* PROGRESS BAR */
+
+.progress-track {
+    width: 100%;
+    height: 15px;
+    background: #293954;
+    border-radius: 30px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #00d4ff, #7c5cff, #42e6a4);
+    border-radius: 30px;
+    transition: width 1.2s ease;
+    box-shadow: 0 0 15px #00d4ff80;
+}
+
+/* BUTTON */
+
+.dashboard-section button {
+    padding: 13px 25px;
+    color: white;
+    background: linear-gradient(100deg, #168bff, #7549ef);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dashboard-section button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px #428cff70;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .dashboard {
+        padding: 15px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header,
+    .dashboard-section {
+        padding: 22px;
+    }
+}
+
+        
+    </style>
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <a href="index.html" class="dashboard-back">
+            ← Back to CURIOVERSE
+        </a>
+
+        <header class="dashboard-header">
+            <h1>🚀 Learning Dashboard</h1>
+            <p>Welcome to your personal curiosity space!</p>
+        </header>
+
+        <section class="dashboard-grid">
+
+            <article class="dashboard-card">
+                <h3>🔍 Total Discoveries</h3>
+                <div class="dashboard-number" id="dashDiscoveries">0</div>
+            </article>
+
+            <article class="dashboard-card">
+                <h3>🧠 Quizzes Completed</h3>
+                <div class="dashboard-number" id="dashQuizzes">0</div>
+            </article>
+
+            <article class="dashboard-card">
+                <h3>❤️ Favourite Categories</h3>
+                <div class="dashboard-number" id="dashFavorites">0</div>
+            </article>
+
+            <article class="dashboard-card">
+                <h3>📅 Learning Streak</h3>
+                <div class="dashboard-number" id="dashStreak">0 Days</div>
+            </article>
+
+        </section>
+
+        <section class="dashboard-section">
+            <h2>📊 Your Learning Progress</h2>
+            <p id="progressText">0 discoveries completed</p>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <p>Goal: 20 discoveries</p>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>🏆 Your Achievements</h2>
+            <p id="achievementText">
+                Start exploring to unlock your achievements!
+            </p>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>💡 Keep Exploring!</h2>
+            <p>Every discovery is a new step towards knowledge.</p>
+
+            <button onclick="location.href='index.html'">
+                Explore CURIOVERSE
+            </button>
+        </section>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
